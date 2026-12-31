@@ -1,0 +1,8 @@
+app/
+dist/
+pkg/
+pkg.zip
+*.log
+bin/
+obj/
+.vs/
